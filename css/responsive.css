@@ -1,0 +1,318 @@
+/* --- Desktop | 992px and up ---- */
+
+@media screen and (min-width: 992px) {
+
+    .container {
+        max-width: 147rem;
+        padding: 0rem 1.5rem;
+    }
+
+}
+
+/* --- Tablet | 991px and down ---- */
+
+@media screen and (max-width: 991px) {
+
+    html {
+        font-size: 62.5%;
+    }
+
+    .container {
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+
+    body {
+        background-image: url(../img/mai-bg-mobile.png);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: 100% 100%;
+    }
+
+    .hero_section {
+        padding-top: 11rem;
+    }
+
+    .hero_text {
+        max-width: 40rem;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .hero_text h6 {
+        font-size: 3.3rem;
+        text-align: left;
+        margin-left: 0;     
+    }
+
+    .hero_text h2 {
+        font-size: 6.6rem;
+    }
+
+    .hero_text h2 .square_shape {
+        width: 39rem;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .hero_text h2 strong {
+        font-size: 6.3rem;
+        position: initial;
+        margin-top: 2rem;
+    }
+
+    .hero_text h2 span {
+        font-size: 5.2rem;
+        margin-top: 0;
+        padding-bottom: 0.2rem;
+    }
+
+    .hero_text h2 span img {
+        width: 38rem;
+    }
+
+    .paper_shape img {
+        width: 25.5rem;
+        transform: rotate(20deg);
+        margin-left: -4.8rem;
+    }
+
+    .paper_shape {
+        max-width: 40rem;
+        width: 100%;
+        margin: 0 auto;
+        text-align: left;
+        left: 50%;
+        transform: translateX(-50%);
+        top: 14.5rem;
+    }  
+
+    .hero_text p {
+        font-size: 2.4rem;
+        max-width: 30.7rem;
+        width: 100%;
+        margin: 2rem auto;
+    } 
+
+    .about_section {
+        padding-top: 15rem;
+    }
+
+    .about_text h3 {
+        font-size: 5rem;
+    }
+
+    .about_text p {
+        font-size: 2rem;
+    }
+
+    .about_right {
+        padding-top: 2.5rem;
+        grid-gap: 1.5rem;
+    }
+
+    .about_box {
+        padding: 2rem 2.5rem 3rem;
+    }
+
+    .about_cnt h3 {
+        font-size: 4.8rem;
+    }
+
+    .marketing_section {
+        padding-top: 12rem;
+    }
+
+    .marketing_title h3,
+    .marketing_title h3 span {
+        font-size: 5rem;
+    }
+
+    .marketing_title h3 br {
+        display: none;
+    }
+
+    .marketing_wrapper {
+        padding-top: 1.5rem; 
+    }
+
+    .marketing_item {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .marketing_button {
+         width: 100%;
+    }
+
+    .marketing_content {
+        width: 100%;
+        position: initial;
+        margin-bottom: 2rem;
+    }
+
+    .marketing_button a {
+        margin-bottom: 1rem;
+        min-height: 7rem;
+    }
+
+    .marketing_button a::after {
+        right: initial;
+        left: 50%;
+        transform: translateX(-50%) rotate(45deg);
+        top: initial;
+        bottom: -1.2rem;
+    }
+
+    .marketing_button.active a {
+        margin-left: 0rem; 
+    }
+
+    .marketing_button.active a::after {
+        background: #7C90FF;
+    }
+
+    .effort_section {
+        padding-top: 13.2rem;
+    }
+
+    .effort_text {
+        margin-top: 3.8rem;
+    }
+
+    .effort_text h3 {
+        font-size: 5rem;
+        margin-bottom: 1.4rem;
+    }
+
+    .waiting_section {
+        padding-top: 12rem;
+    }
+
+    .waiting_text h6 {
+        font-size: 3.6rem;
+        text-align: center;
+        margin-left: 0;
+    }
+
+    .waiting_text h3 {
+        font-size: 7.5rem;
+        letter-spacing: -0.4rem;
+        padding-bottom: 1.2rem;
+    }
+
+    .waiting_text h3 img {
+        width: 24.8rem;
+    }
+
+    .waiting_text p {
+        padding: 0 1rem;
+    }
+
+    .contact_section {
+        padding: 17rem 0rem 12.7rem;
+    }
+
+    .contact_title h3 {
+        font-size: 6rem;
+        line-height: 1;
+        letter-spacing: -0.24rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .contact_title h4 {
+        font-size: 4rem;
+        letter-spacing: -0.2rem;
+    }
+
+    .footer_wrapper {
+        padding-bottom: 6rem;
+    }
+
+    .footer_links {
+        margin-top: 6rem;
+    }
+
+    .copyright_text {
+        padding: 3.8rem 0rem 4.6rem;
+    }
+
+}
+
+
+/* --- Mobile | 767px and down ---- */
+
+@media screen and (max-width: 767px) {
+
+    .scrolltop_btn {
+        right: 2rem;
+        bottom: 2rem;
+    }
+
+    .navbar-brand img {
+        width: 24rem;
+    }
+
+    .about_right {
+        grid-gap: 0.8rem;
+    }
+
+    .about_box {
+        padding: 1rem 1rem 1.5rem;
+        gap: 0.8rem;
+    }
+
+    .about_icon img {
+        width: 1.8rem;
+        margin-top: 1rem;
+    }
+
+    .about_cnt h3 {
+        font-size: 3.6rem;
+    }
+
+    .about_cnt p {
+        font-size: 1.4rem;
+    }
+
+    .marketing_section {
+        padding-top: 10rem;
+    }
+
+    .marketing_content {
+        padding: 2.4rem 2rem 7.7rem;
+    }
+
+    .marketing_content h3 {
+        font-size: 3.6rem;
+    }
+
+    .effort_text h3 br {
+        display: none;
+    }
+
+    .waiting_section {
+        padding-top: 10rem;
+    }
+
+    .footer_wrapper {
+        padding-bottom: 5.2rem;
+    }
+
+    .copyright_text p {
+        max-width: 27rem;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+}
+
+
+/*----- xs devices 575px and down -----*/
+@media screen and (max-width: 575px) {
+
+    html {
+        font-size: 2.272vw;
+    }
+
+}
